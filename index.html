@@ -209,6 +209,122 @@ b.chev{color:#c7c7cc;font-weight:400;font-size:20px}
 #mip-phone .as-sbox input::placeholder{color:#8e8e93}
 .as-sbox svg{position:absolute;right:11px;top:50%;transform:translateY(-50%);pointer-events:none}
 #mip-phone .as-sbox input:not(:placeholder-shown){padding-right:38px}
+
+/* 天机通 */
+.mip-view:has(.tj){background:#0e0a08}
+.tj{position:relative;height:100%;display:flex;flex-direction:column;overflow:hidden;color:#f3e6c8}
+#tjscreen{flex:1;display:flex;flex-direction:column;min-height:0}
+.tj-hd,.tj-hd2{display:flex;align-items:center;gap:8px;padding:6px 12px 8px;background:#1a1311;border-bottom:1px solid rgba(214,173,85,.35);flex:none}
+.tj-back{color:#d6ad55;display:flex;padding:4px}
+.tj-ttl{flex:1;display:flex;flex-direction:column;line-height:1.15;min-width:0}
+#mip-phone .tj-ttl small{font-size:11px;color:#c9a14e;font-weight:600;letter-spacing:.5px}
+.tj-ttl b{font-size:21px;letter-spacing:3px;font-weight:600}
+.tj-hd2t{flex:1;font-size:19px;letter-spacing:4px;font-weight:600}
+.tj-top-r{display:flex;align-items:center;gap:8px}
+.tj-bell{position:relative;width:38px;height:38px;border-radius:50%;border:1px solid rgba(214,173,85,.5);background:#2a2018;color:#d6ad55;display:flex;align-items:center;justify-content:center;flex:none}
+.tj-red{position:absolute;top:3px;right:3px;width:10px;height:10px;border-radius:50%;background:#ff3b30;box-shadow:0 0 0 2px #1a1311}
+.tj-pill{display:flex;align-items:center;gap:6px;height:38px;border:1px solid rgba(214,173,85,.45);border-radius:20px;padding:0 4px 0 9px;background:#120d0b}
+.tj-chip{width:20px;height:20px;border-radius:50%;background:radial-gradient(circle,#b22a2e 0 38%,#f0d9a0 40% 52%,#b22a2e 54%);border:1.5px dashed #f0d9a0;flex:none}
+.tj-pill b{font-size:15px;min-width:34px;text-align:center;font-weight:600;cursor:pointer}
+.tj-plus{width:28px;height:28px;border-radius:50%;background:#d6ad55;color:#2a1a0c;font-weight:700;font-size:18px;line-height:1}
+/* table */
+.tj-table{position:relative;flex:1;overflow:hidden;background:radial-gradient(circle at 50% 38%,#1f9a56,#0f6a38 62%,#0a4a29)}
+.tj-table::after{content:"";position:absolute;inset:10px;border:1.5px dashed rgba(240,217,160,.45);border-radius:18px;pointer-events:none}
+.tj-stage{position:absolute;inset:0;transform-origin:0 0;transition:transform .6s cubic-bezier(.3,.7,.2,1)}
+.tj-item{position:absolute;transform:translate(-50%,-50%);cursor:pointer;transition:opacity .4s}
+.tj-item svg{display:block;width:100%;height:auto;filter:drop-shadow(0 6px 8px rgba(0,0,0,.45))}
+.tj-stage.zoomed .tj-item:not(.sel){opacity:.1;pointer-events:none}
+.tj-hint{position:absolute;left:0;right:0;bottom:22px;text-align:center;color:rgba(255,247,224,.7);font-size:13px;letter-spacing:2px;transition:opacity .3s;pointer-events:none}
+.tj-pop{position:absolute;left:14px;right:14px;bottom:18px;background:linear-gradient(180deg,#2a1e17,#181210);border:1px solid rgba(214,173,85,.55);border-radius:18px;padding:14px 16px;text-align:center;box-shadow:0 12px 30px rgba(0,0,0,.6);transform:translateY(150%);transition:transform .45s cubic-bezier(.2,.9,.3,1.1);z-index:5}
+.tj-pop.on{transform:none}
+.tj-pop b{display:block;font-size:22px;letter-spacing:4px;color:#f6dc9a}
+#mip-phone .tj-pop span{display:block;font-size:13px;color:#b9a27a;margin:2px 0 12px}
+.tj-pop-b{display:flex;gap:10px}
+.tj-pop-b button{flex:1;height:42px;border-radius:12px;border:1px solid rgba(214,173,85,.5);background:#241a14;color:#f3e6c8;font-size:15px}
+.tj-pop-b .go{background:linear-gradient(180deg,#c9332f,#8f1f22);border-color:#e0b25a;color:#fff7e0;font-weight:700;letter-spacing:3px}
+.tj-pop-b button:disabled{opacity:.4}
+.tj-black{position:absolute;inset:0;z-index:40;background:#000;color:#fff;display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .45s}
+.tj-black.on{opacity:1;pointer-events:auto}
+.tj-black p{margin:0;padding:0 30px;text-align:center;font-size:20px;letter-spacing:2px;line-height:1.7}
+/* game */
+.tj-scroll{flex:1;overflow-y:auto;padding:12px 14px 20px;background:linear-gradient(#17100d,#0e0a08);-webkit-overflow-scrolling:touch}
+.tj-banner{position:relative;margin:36px 0 -2px;height:42px;display:flex;align-items:center;justify-content:space-between;padding:0 12px;border-radius:10px 10px 0 0;background:linear-gradient(180deg,#b52a2b,#7a1518);border-top:2px solid #d6ad55;border-bottom:2px solid #d6ad55;color:#f6dc9a;letter-spacing:5px;font-size:17px;font-weight:600}
+.tj-banner span{width:36%;text-align:center}
+.tj-medal{position:absolute;left:50%;top:-32px;transform:translateX(-50%);width:62px;height:62px;border-radius:50%;background:#1a100c;border:3px solid #d6ad55;box-shadow:0 0 0 3px rgba(214,173,85,.3);overflow:hidden}
+.tj-medal svg{width:100%;height:100%;display:block}
+.tj-frame{padding:8px 20px;background:linear-gradient(90deg,#8b1b1d 0 7%,#2a1c14 7% 93%,#8b1b1d 93%);border:2px solid #b8923f;border-top:0;border-radius:0 0 12px 12px}
+.tj-board{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;background:#100b09;padding:4px;border-radius:8px}
+.tj-cell{aspect-ratio:1;border-radius:7px;background:linear-gradient(160deg,#ebe5d8,#cfc7b5);display:flex;align-items:center;justify-content:center;padding:7%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.15)}
+.tj-cell svg{width:100%;height:100%;display:block}
+.tj-cell.spin{opacity:.85}
+.tj-cell.win{animation:tjWin .7s ease-in-out infinite alternate;box-shadow:0 0 0 2px #f2c14e,0 0 14px #f2c14e}
+@keyframes tjWin{from{transform:scale(1)}to{transform:scale(1.07)}}
+@media(prefers-reduced-motion:reduce){.tj-cell.win,.tj-slip{animation:none}}
+.tj-res{text-align:center;font-size:26px;letter-spacing:10px;text-indent:10px;color:#8b8479;margin:18px 0 4px;min-height:36px}
+.tj-res.hit{color:#f6c84a;text-shadow:0 0 12px rgba(246,200,74,.5)}
+.tj-resub{text-align:center;font-size:12.5px;color:#b9a27a;min-height:18px}
+.tj-slip{display:block;margin:8px auto;background:#b22a2e;color:#fff3d1;border:1px solid #e0b25a;border-radius:8px;padding:5px 14px;font-size:13px;animation:tjSl 1.6s ease-in-out infinite}
+@keyframes tjSl{50%{transform:translateY(-3px)}}
+.tj-bet{display:flex;justify-content:space-between;align-items:baseline;border:1px solid rgba(214,173,85,.3);border-radius:10px;padding:14px 16px;margin:10px 0;background:#0d0907;color:#cbbd9f}
+.tj-bet b{font-size:21px;color:#f3e6c8;margin:0 4px}.tj-bet span:last-child b{font-size:30px;color:#f6c84a}
+.tj-panel{border:1px solid rgba(214,173,85,.3);border-radius:14px;padding:12px;background:#120d0b}
+.tj-chips{display:flex;gap:8px}
+.tj-chips button{flex:1;height:44px;border-radius:22px;border:1px solid rgba(214,173,85,.45);color:#b9a27a;font-size:14.5px}
+.tj-chips button.on{background:#d6ad55;color:#2a1a0c;font-weight:700}
+.tj-chips .fast{flex:1.25}
+.tj-spinrow{display:grid;grid-template-columns:44px 1fr 44px 1.8fr;gap:8px;margin-top:10px}
+.tj-spinrow button,.tj-spinrow div{height:54px;border-radius:8px;border:1px solid rgba(214,173,85,.35);background:#1a130f;display:flex;align-items:center;justify-content:center;font-size:22px}
+.tj-spinrow .go{border:1px dashed #d6ad55;font-size:19px;letter-spacing:4px;color:#f6dc9a;background:linear-gradient(180deg,#5a1a1b,#2a0f10)}
+.tj-spinrow .go.busy{opacity:.5}
+.tj-err{color:#e0634f;font-weight:600;min-height:20px;margin-top:8px;font-size:14px}
+.tj-link{display:block;margin:6px auto 0;color:#b9a27a;font-size:13px;text-decoration:underline;text-underline-offset:3px}
+/* manual */
+.tj-card{background:#1b1411;border:1px solid rgba(214,173,85,.3);border-radius:14px;padding:16px 14px}
+#mip-phone .tj-card small{display:block;color:#c9a14e;font-size:12px;letter-spacing:1px;margin-bottom:2px}
+.tj-card h3{font-size:20px;letter-spacing:3px;margin:16px 0 10px;font-weight:600;display:flex;justify-content:space-between;align-items:baseline}
+.tj-card h3:first-of-type{margin-top:2px}
+.tj-card h3 em{font-style:normal;font-size:13px;color:#c9a14e;letter-spacing:0}
+.tj-phead,.tj-prow{display:grid;grid-template-columns:1.9fr 1fr 1fr 1fr;align-items:center;gap:4px;text-align:right}
+.tj-phead{color:#8d7d62;font-size:12px;padding-bottom:6px;border-bottom:1px solid rgba(255,255,255,.08)}
+.tj-phead span:first-child{text-align:left}
+.tj-prow{padding:9px 0;border-bottom:1px solid rgba(255,255,255,.06);grid-template-columns:42px 1fr 1fr 1fr 1fr}
+.tj-prow i{width:38px;height:38px;border-radius:8px;background:#241a15;border:1px solid rgba(255,255,255,.12);padding:4px;display:block}
+.tj-prow i svg{width:100%;height:100%;display:block}
+.tj-prow b{text-align:left;font-weight:600;font-size:15px}
+.tj-prow span{font-size:14.5px;font-weight:600}
+#mip-phone .tj-prow span small{display:block;font-size:11px;color:#8d7d62;font-weight:400}
+.tj-pn{font-size:13px;line-height:1.6;color:#b9a27a;margin:10px 0}
+.tj-lines{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.tj-lines div{background:#241a15;border-radius:8px;padding:6px 3px;text-align:center;font-size:11px;color:#b9a27a}
+.tj-lines svg{width:100%;display:block;margin-bottom:3px}
+.tj-mech{background:#241a15;border:1px solid rgba(255,255,255,.08);border-radius:10px;padding:12px;margin-top:10px}
+.tj-mech b{color:#e8a58a;font-size:17px;letter-spacing:2px;font-weight:600}
+.tj-mech p{margin:6px 0;font-size:14px;line-height:1.55;color:#f3e6c8}
+#mip-phone .tj-mech small{color:#8d7d62;font-size:12.5px}
+.tj-mech.lock b,.tj-mech.lock p{color:#6f6252}
+/* dark modal */
+.mip-modal.tj .mip-sheet{background:#1d1512;color:#f3e6c8;border:1px solid rgba(214,173,85,.45)}
+.mip-modal.tj .mip-sh-t{color:#f6dc9a;letter-spacing:2px}
+.mip-modal.tj .mip-in{background:#0d0907!important;color:#f3e6c8;border-color:rgba(214,173,85,.35)!important}
+.mip-modal.tj .mip-quick button{background:#2a1f19;color:#e8cd8a}
+.mip-modal.tj .mip-sh-b button{background:#2a1f19;color:#f3e6c8}
+.mip-modal.tj .mip-sh-b .pri{background:#b22a2e;color:#fff3d1}
+.tj-m{text-align:left}
+.tj-mrow{display:flex;justify-content:space-between;align-items:center;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.tj-mrow.big b{font-size:24px;color:#f6c84a}
+#mip-phone .tj-m small{display:block;font-size:12px;color:#8d7d62}
+.tj-mnote{font-size:12.5px;color:#b9a27a;line-height:1.5;margin:8px 0}
+.tj-mdesc{font-size:15px;line-height:1.6;margin:4px 0 8px}
+.tj-msec{margin-top:14px;font-weight:600;display:flex;justify-content:space-between;align-items:baseline}
+.tj-bar{height:6px;border-radius:3px;background:#2a1f19;margin:6px 0 4px;overflow:hidden}
+.tj-bar i{display:block;height:100%;background:linear-gradient(90deg,#d6ad55,#f6c84a)}
+.tj-tier{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.07)}
+.tj-tier>span{flex:1;font-size:14px}
+.tj-tier b{color:#f6c84a}
+.tj-tier button{background:#b22a2e;color:#fff3d1;border-radius:14px;padding:5px 14px;font-size:13.5px;font-weight:600}
+.tj-tier em{font-style:normal;font-size:13px;color:#8d7d62}.tj-tier em.lock{color:#6f6252}
+.mip-get.open{background:transparent;border:1px solid var(--blue)}
+
 /* modal */
 .mip-modal{position:absolute;inset:0;z-index:20;background:rgba(0,0,0,.4);display:flex;align-items:center;justify-content:center;padding:24px;animation:mipFade .15s}
 @keyframes mipFade{from{opacity:0}to{opacity:1}}
@@ -307,6 +423,7 @@ function M() {
   m.global.inject ??= true;
   m.global.fab ??= null;
   m.global.daySpeed ??= 1;
+  m.global.dev ??= false;
   m.cards ??= {};
   return m;
 }
@@ -319,7 +436,7 @@ function cardKey() {
   return ch?.avatar ? 'char_' + ch.avatar : 'none';
 }
 const newCard = () => ({
-  balance: 0, ledger: [], story: null, bankSt: null, frac: 0, day: 0, earned: 0, black: false, neg: 0, col: null, dayDone: [], tier: 'normal',
+  balance: 2000, ledger: [], inst: [], tjt: { bonus: 0, cash: 0, rec: 0, claimed: [], mails: [], spins: 0, seen: [], slips: [], bet: 100 }, story: null, bankSt: null, frac: 0, day: 0, earned: 0, black: false, neg: 0, col: null, dayDone: [], tier: 'normal',
   loan: { principal: 0, accrued: 0 },
   fx: { cash: 0, shares: 0, avg: 0, price: 100, candles: [], cur: null, n: 0, regime: null, t: Date.now(), log: [], margin: 0, lev: 0 },
   contacts: [], chats: {}, unread: {},
@@ -327,7 +444,7 @@ const newCard = () => ({
 function D() {
   const m = M(), k = cardKey();
   const d = (m.cards[k] ??= newCard());
-  if (d.day === undefined || d.fx.margin === undefined || d.story === undefined) {
+  if (d.day === undefined || d.fx.margin === undefined || d.story === undefined || d.tjt === undefined) {
     const n = newCard();
     for (const key of Object.keys(n)) if (d[key] === undefined) d[key] = n[key];
     for (const key of Object.keys(n.fx)) if (d.fx[key] === undefined) d.fx[key] = n.fx[key];
@@ -823,6 +940,7 @@ const ICONS = {
   appstore: `<svg viewBox="0 0 60 60"><defs><linearGradient id="gA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2bc4ff"/><stop offset="1" stop-color="#0a6cff"/></linearGradient></defs><rect width="60" height="60" fill="url(#gA)"/><g stroke="#fff" stroke-width="4.4" stroke-linecap="round" fill="none"><path d="M30 14L19 42M30 14L41 42M22.5 33H37.5M16 44.5h10"/></g></svg>`,
   contacts: `<svg viewBox="0 0 60 60"><rect width="60" height="60" fill="#e5e5ea"/><circle cx="29" cy="24" r="9" fill="#8e8e93"/><path d="M11 50c2-11 10-15 18-15s16 4 18 15z" fill="#8e8e93"/><g><rect x="54" y="8" width="6" height="8" fill="#ff9f0a"/><rect x="54" y="18" width="6" height="8" fill="#30d158"/><rect x="54" y="28" width="6" height="8" fill="#0a84ff"/><rect x="54" y="38" width="6" height="8" fill="#ff453a"/></g></svg>`,
   fx: `<svg viewBox="0 0 60 60"><defs><linearGradient id="gF" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#101c16"/><stop offset="1" stop-color="#000"/></linearGradient><linearGradient id="gM" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#30d158" stop-opacity=".5"/><stop offset="1" stop-color="#30d158" stop-opacity="0"/></linearGradient></defs><rect width="60" height="60" fill="url(#gF)"/><path d="M0 16H60M0 30H60M0 44H60" stroke="#fff" stroke-opacity=".07"/><path d="M0 44L14 18L30 24L46 3L60 1V60H0Z" fill="url(#gM)"/><g stroke-linecap="round"><path d="M14 18V42" stroke="#30d158" stroke-width="2"/><rect x="10" y="28" width="8" height="12" rx="1.5" fill="#30d158"/><path d="M30 24V42" stroke="#ff453a" stroke-width="2"/><rect x="26" y="28" width="8" height="7" rx="1.5" fill="#ff453a"/><path d="M46 3V39" stroke="#30d158" stroke-width="2"/><rect x="42" y="7" width="8" height="28" rx="1.5" fill="#30d158"/></g></svg>`,
+  tjt: `<svg viewBox="0 0 60 60"><defs><linearGradient id="gT" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dc403a"/><stop offset="1" stop-color="#7a1217"/></linearGradient></defs><rect width="60" height="60" fill="url(#gT)"/><circle cx="30" cy="31" r="21" fill="none" stroke="#f0c24a" stroke-width="1.4" stroke-dasharray="1.2 3.4"/><path d="M16 24l-3-12 11 6zM44 24l3-12-11 6z" fill="#f0c24a"/><ellipse cx="30" cy="34" rx="15" ry="13" fill="#f0c24a"/><circle cx="30" cy="25.5" r="1.9" fill="#dc403a"/><path d="M22.5 33q2.6-3.2 5.2 0M32.3 33q2.6-3.2 5.2 0" fill="none" stroke="#7a1217" stroke-width="2" stroke-linecap="round"/><path d="M27.5 39q2.5 3 5 0" fill="none" stroke="#7a1217" stroke-width="1.8" stroke-linecap="round"/></svg>`,
   bank: `<svg viewBox="0 0 60 60"><defs><linearGradient id="gB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4cd964"/><stop offset="1" stop-color="#14a44d"/></linearGradient></defs><rect width="60" height="60" fill="url(#gB)"/><path d="M30 11L50 22H10z" fill="#fff"/><g fill="#fff"><rect x="14" y="26" width="5" height="16" rx="1.5"/><rect x="23" y="26" width="5" height="16" rx="1.5"/><rect x="32" y="26" width="5" height="16" rx="1.5"/><rect x="41" y="26" width="5" height="16" rx="1.5"/><rect x="10" y="45" width="40" height="5" rx="2"/></g></svg>`,
   settings: `<svg viewBox="0 0 60 60"><defs><linearGradient id="gS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b8b8be"/><stop offset="1" stop-color="#6e6e75"/></linearGradient></defs><rect width="60" height="60" fill="url(#gS)"/><g fill="#2c2c2e" transform="translate(30 30)"><circle r="14"/>${[0, 45, 90, 135].map(a => `<rect x="-4" y="-20" width="8" height="40" rx="2" transform="rotate(${a})"/>`).join('')}</g><circle cx="30" cy="30" r="6" fill="#9a9aa0"/></svg>`,
 };
@@ -832,10 +950,10 @@ const nav = (title, { back, right = '' } = {}) =>
   `<div class="mip-nav">${back ? `<button class="mip-back" data-a="back">${CHEV}<span>${esc(back)}</span></button>` : '<span></span>'}<div class="mip-nav-r">${right}</div></div><h1 class="mip-h1">${esc(title)}</h1>`;
 
 /* ---------- modal ---------- */
-function modal({ title, msg = '', html = '', input, ok = '确定', cancel = '取消', danger, onMount, onOk }) {
+function modal({ title, msg = '', html = '', input, ok = '确定', cancel = '取消', danger, cls = '', onMount, onOk }) {
   const ph = $('#mip-phone'); if (!ph) return;
-  const el = document.createElement('div'); el.className = 'mip-modal';
-  el.innerHTML = `<div class="mip-sheet"><div class="mip-sh-t">${esc(title)}</div>${msg ? `<div class="mip-sh-m">${msg}</div>` : ''}${input ? `<input class="mip-in" type="text" inputmode="decimal" placeholder="${esc(input.ph || '')}" value="${esc(input.val ?? '')}">` : ''}${html}<div class="mip-sh-b"><button data-m="c">${cancel}</button>${onOk ? `<button data-m="o" class="${danger ? 'dg' : 'pri'}">${ok}</button>` : ''}</div></div>`;
+  const el = document.createElement('div'); el.className = 'mip-modal' + (cls ? ' ' + cls : '');
+  el.innerHTML = `<div class="mip-sheet"><div class="mip-sh-t">${esc(title)}</div>${msg ? `<div class="mip-sh-m">${msg}</div>` : ''}${input ? `<input class="mip-in" type="text" inputmode="${input.mode || 'decimal'}" placeholder="${esc(input.ph || '')}" value="${esc(input.val ?? '')}">` : ''}${html}<div class="mip-sh-b"><button data-m="c">${cancel}</button>${onOk ? `<button data-m="o" class="${danger ? 'dg' : 'pri'}">${ok}</button>` : ''}</div></div>`;
   ph.appendChild(el);
   el.addEventListener('click', e => {
     const b = e.target.closest('[data-m]');
@@ -861,9 +979,10 @@ function askAmount(title, msg, max, cb) {
 }
 
 /* ---------- views ---------- */
-const S = { open: false, app: 'home', stack: [], p: {}, fxTab: 'mkt', busy: false, buyTier: 0.25, sellTier: 0.5, as: { tab: 'home', q: '', cat: '' } };
+const S = { open: false, app: 'home', stack: [], p: {}, fxTab: 'mkt', busy: false, buyTier: 0.25, sellTier: 0.5, as: { tab: 'home', q: '', cat: '' }, tj: { view: 'table', boot: false, zoom: null, bet: 100, fast: false, busy: false, grid: null, from: null, iv: null } };
 const AS_APPS = [
   { n: 'FX', s: '模拟炒股 · 实时行情', c: '财务', h: 140, fx: true },
+  { n: '天机通', s: '娱乐模拟器 · 内含喵喵赐福', c: '游戏', h: 5, id: 'tjt' },
   { n: 'Orbit 日历', s: '把每一天安排得井井有条', c: '生产力', h: 215 },
   { n: 'Pixel Quest', s: '像素世界的冒险之旅', c: '游戏', h: 280 },
   { n: 'Tunebox', s: '随时随地的音乐库', c: '音乐', h: 340 },
@@ -876,9 +995,10 @@ const AS_APPS = [
   { n: 'Focus Timer', s: '番茄钟与专注统计', c: '生产力', h: 45 },
   { n: 'Circle', s: '同城兴趣小圈子', c: '社交', h: 255 },
 ];
-const AS_FEAT = ['Orbit 日历', 'Pixel Quest', 'Tunebox', 'Wander'];
+const asBtn = x => (x.fx ? '<span class="as-inst">已安装</span>' : x.id ? (D().inst.includes(x.id) ? `<button class="mip-get open" data-a="open" data-app="${x.id}">打开</button>` : `<button class="mip-get" data-a="asget" data-id="${x.id}">获取</button>`) : '<button class="mip-get" data-a="get">获取</button>');
+const AS_FEAT = ['天机通', 'Orbit 日历', 'Pixel Quest', 'Tunebox', 'Wander'];
 const AS_CATS = [['生产力', '#ff9f0a'], ['社交', '#0a84ff'], ['游戏', '#bf5af2'], ['财务', '#30d158'], ['摄影', '#ff453a'], ['音乐', '#ff375f'], ['旅行', '#64d2ff'], ['健康', '#ff6482']];
-const asIcon = x => x.fx ? `<div class="mip-appi" style="padding:0;overflow:hidden">${ICONS.fx}</div>` : `<div class="mip-appi" style="background:linear-gradient(160deg,hsl(${x.h} 70% 62%),hsl(${(x.h + 30) % 360} 70% 44%))">${esc(x.n[0])}</div>`;
+const asIcon = x => x.id === 'tjt' ? `<div class="mip-appi" style="padding:0;overflow:hidden">${ICONS.tjt}</div>` : x.fx ? `<div class="mip-appi" style="padding:0;overflow:hidden">${ICONS.fx}</div>` : `<div class="mip-appi" style="background:linear-gradient(160deg,hsl(${x.h} 70% 62%),hsl(${(x.h + 30) % 360} 70% 44%))">${esc(x.n[0])}</div>`;
 const TABI = {
   home: '<rect x="4" y="4" width="16" height="16" rx="3.5"/><path d="M8 9h8M8 13h8M8 17h5"/>',
   rank: '<path d="M5 20v-8M12 20V5M19 20v-5"/>',
@@ -886,13 +1006,279 @@ const TABI = {
   me: '<circle cx="12" cy="8.5" r="3.8"/><path d="M4.5 20c.8-4 3.8-6 7.5-6s6.7 2 7.5 6"/>',
 };
 let asTimer = null;
+/* ---------- 天机通 (Tianjitong) mini casino simulator ---------- */
+const TJ_ORDER = ['cat', 'bell', 'jade', 'slip', 'coin', 'fish'];
+const TJ_NAME = { cat: '猫神', bell: '铜铃', jade: '玉', slip: '神签', coin: '铜钱', fish: '鱼干' };
+const TJ_PAY = { cat: [136, 720, 4000], bell: [53, 120, 288], jade: [27, 56, 120], slip: [14, 28, 50], coin: [10, 15, 24], fish: [7, 10, 13] };
+const TJ_CORNER = { cat: 20, bell: 6, jade: 3, slip: 1.5, coin: 0.75, fish: 0.4 };
+const TJ_P = [0.045, 0.085, 0.13, 0.19, 0.25, 0.30];   // symbol weights (cat, bell, jade, slip, coin, fish)
+const TJ_Q = 0.6;                                       // house adjustment: ~37.6% return (simulated over 8M spins)
+const TJ_LINES = [['中线', [1, 1, 1, 1, 1]], ['上线', [0, 0, 0, 0, 0]], ['下线', [2, 2, 2, 2, 2]], ['谷线', [0, 1, 2, 1, 0]], ['山线', [2, 1, 0, 1, 2]]];
+const TJ_BETS = [100, 200, 500, 1000, 2000, 5000, 10000, 20000, 50000];
+const TJ_TIERS = [[1000, 288], [5000, 588], [10000, 888], [100000, 1888], [180000, 2888]];
+const TJ_MECH = {
+  offer: { name: '猫神供奉', desc: '鱼干连线时，盘面每有一枚猫神，就额外再发一份鱼干线奖。', note: '每枚猫神 +1 份鱼干线奖' },
+  bless: { name: '猫神赐福', desc: '正中心猫神未参与猫神连线时，本轮所有连线奖金（含供奉加奖）变为五倍，且每尾鱼干单独派奖。', note: '连线奖金 ×5 · 每尾鱼干 0.13× 总押注' },
+  guard: { name: '四方镇守', desc: '轮面四角为同一种符号。', note: '猫神 20× · 铜铃 6× · 玉 3× · 神签 1.5× · 铜钱 0.75× · 鱼干 0.4×（乘总押注）' },
+};
+const TJ_ITEMS = { cat: { name: '喵喵赐福', sub: '迷你老虎机 · 五轮五线', ready: true }, cards: { name: '扑克牌', sub: '即将开放' }, scratch: { name: '刮刮卡', sub: '即将开放' } };
+const SV = (inner, st) => `<svg viewBox="0 0 64 64" fill="none" stroke="${st}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">${inner}</svg>`;
+const TJ_SVG = {
+  cat: SV('<path d="M9 17V9h8M55 17V9h-8M9 47v8h8M55 47v8h-8" stroke-width="1.8" opacity=".75"/><circle cx="32" cy="33" r="21" stroke-width="1.8" stroke-dasharray="1.2 3.6"/><path d="M20 28l-3-10 9 4M44 28l3-10-9 4"/><ellipse cx="32" cy="35" rx="13" ry="11.5"/><path d="M24.5 33q2.3-3 4.6 0M34.9 33q2.3-3 4.6 0"/><path d="M29 39.5q3 3 6 0"/><circle cx="32" cy="26.5" r="1.5" fill="#cf4a42" stroke="none"/><path d="M19 36h-5M19 39l-4 2M45 36h5M45 39l4 2" stroke-width="1.6"/>', '#cf4a42'),
+  bell: SV('<circle cx="32" cy="12" r="3"/><path d="M32 15v4"/><path d="M17 43c3-3 4-8 4-14a11 11 0 0 1 22 0c0 6 1 11 4 14z"/><path d="M27 47a5 5 0 0 0 10 0"/><path d="M22 37h20" opacity=".55"/>', '#c49524'),
+  jade: SV('<circle cx="32" cy="25" r="14"/><circle cx="32" cy="25" r="5.5"/><path d="M32 11v3.5M32 35.5V39M18 25h3.5M42.5 25H46" stroke-width="1.8"/><path d="M32 39v13M28 52l4 7 4-7"/>', '#3a9a8a'),
+  slip: SV('<g transform="rotate(-12 32 32)"><rect x="22" y="8" width="20" height="48" rx="4"/><rect x="26" y="12" width="12" height="40" rx="2" opacity=".45"/><text x="32" y="38" text-anchor="middle" font-size="15" font-weight="700" fill="#b02a2e" stroke="none">吉</text></g>', '#b02a2e'),
+  coin: SV('<circle cx="32" cy="32" r="19" stroke-width="3"/><circle cx="32" cy="32" r="15.5" stroke-width="1" opacity=".55"/><rect x="25" y="25" width="14" height="14" stroke-width="3"/>', '#7b7a2e'),
+  fish: SV('<path d="M8 34c8-12 22-14 34-6l12-9v26l-12-9c-12 8-26 6-34-2z"/><circle cx="18" cy="31" r="1.7" fill="#a8703f" stroke="none"/><path d="M27 24l4 20M34 26l4 16M41 28l3 12" stroke-width="1.6"/>', '#a8703f'),
+};
+const TJ_SLEEP = '<svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="#2a1b12"/><path d="M15 28l-3-14 13 7zM49 28l3-14-13 7z" fill="#c9923a"/><ellipse cx="32" cy="36" rx="19" ry="17" fill="#c9923a"/><circle cx="32" cy="22" r="2.2" fill="#b3191d"/><path d="M21 35q4 4 8 0M35 35q4 4 8 0" fill="none" stroke="#2a1b12" stroke-width="2.4" stroke-linecap="round"/><path d="M29 42q3 3 6 0" fill="none" stroke="#2a1b12" stroke-width="2" stroke-linecap="round"/><path d="M26 49q6 4 12 0" fill="none" stroke="#b3191d" stroke-width="3" stroke-linecap="round"/></svg>';
+const TJ_CATFACE = '<svg viewBox="0 0 120 120"><defs><radialGradient id="tcf" cx=".5" cy=".38" r=".75"><stop offset="0" stop-color="#f2554a"/><stop offset="1" stop-color="#b0171c"/></radialGradient></defs><path d="M16 50L10 8l36 20z" fill="#c4231f" stroke="#f0c24a" stroke-width="3.5" stroke-linejoin="round"/><path d="M104 50L110 8 74 28z" fill="#c4231f" stroke="#f0c24a" stroke-width="3.5" stroke-linejoin="round"/><path d="M22 38L19 20l14 9zM98 38l3-18-14 9z" fill="#ffd9a8"/><ellipse cx="60" cy="68" rx="48" ry="41" fill="url(#tcf)" stroke="#f0c24a" stroke-width="4"/><circle cx="60" cy="38" r="5.5" fill="#f0c24a"/><ellipse cx="29" cy="76" rx="10" ry="6.5" fill="#ff9a92" opacity=".8"/><ellipse cx="91" cy="76" rx="10" ry="6.5" fill="#ff9a92" opacity=".8"/><path d="M34 64q8-10 17 0M69 64q8-10 17 0" fill="none" stroke="#fff3d6" stroke-width="4.5" stroke-linecap="round"/><path d="M55 74h10l-5 6z" fill="#f0c24a"/><path d="M60 80q-7 10-17 4M60 80q7 10 17 4" fill="none" stroke="#fff3d6" stroke-width="3.5" stroke-linecap="round"/><path d="M14 70l-12-3M14 78l-11 5M106 70l12-3M106 78l11 5" stroke="#f0c24a" stroke-width="2.4" stroke-linecap="round"/><path d="M30 104q30 14 60 0" fill="none" stroke="#f0c24a" stroke-width="5" stroke-linecap="round"/><circle cx="60" cy="112" r="7" fill="#f0c24a" stroke="#b0171c" stroke-width="2"/></svg>';
+const tjBack = (tx, ty, rot) => `<g transform="translate(${tx} ${ty}) rotate(${rot})"><g transform="translate(-30 -42)"><rect x="1.5" y="1.5" width="57" height="81" rx="6" fill="#a21f25" stroke="#f0d9a0" stroke-width="2"/><rect x="6" y="6" width="48" height="72" rx="3" fill="none" stroke="#f0c24a" stroke-width="1.2"/><path d="M30 14L46 42L30 70L14 42Z" fill="none" stroke="#f0c24a" stroke-width="1.4"/><path d="M30 25L38 42L30 59L22 42Z" fill="#f0c24a" opacity=".5"/><circle cx="30" cy="42" r="3" fill="#f0c24a"/></g></g>`;
+const TJ_CARDS = `<svg viewBox="0 0 160 120">${tjBack(48, 66, -16)}${tjBack(80, 60, 0)}${tjBack(112, 66, 16)}</svg>`;
+const TJ_SCRATCH = '<svg viewBox="0 0 96 64"><rect x="2" y="2" width="92" height="60" rx="7" fill="#d4d8db" stroke="#e0b25a" stroke-width="3"/><rect x="2" y="2" width="92" height="17" rx="7" fill="#b22a2e"/><rect x="2" y="13" width="92" height="6" fill="#b22a2e"/><text x="48" y="15" text-anchor="middle" font-size="11" font-weight="700" fill="#fff3d1">刮刮乐</text><rect x="9" y="24" width="78" height="31" rx="4" fill="#b9bec2"/><path d="M14 52L30 27M26 53L42 27M38 54L54 28M50 54L66 28M62 54L78 28" stroke="#a2a7ab" stroke-width="2.6"/><circle cx="48" cy="40" r="7" fill="none" stroke="#e0b25a" stroke-width="2"/></svg>';
+
+const tjT = () => D().tjt;
+const tjTotal = t => r2(t.bonus + t.cash);
+const tjFmt = n => (Number.isInteger(n) ? n.toLocaleString('en-US') : n.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }));
+const tjUn = t => t.mails.filter(m => !m.got).length;
+function tjSpend(t, amt) { const b = Math.min(t.bonus, amt); t.bonus = r2(t.bonus - b); t.cash = r2(t.cash - (amt - b)); }
+const tjCum = TJ_PAY;
+const tjCdf = []; TJ_P.reduce((a, x, i) => (tjCdf[i] = a + x), 0);
+const tjDraw = () => { const x = Math.random(); for (let i = 0; i < 6; i++) if (x < tjCdf[i]) return TJ_ORDER[i]; return 'fish'; };
+const tjBoard = () => { const g = [[], [], []]; for (let c = 0; c < 5; c++) for (let r = 0; r < 3; r++) g[r][c] = tjDraw(); return g; };
+function tjEval(g, bet) {
+  const lb = bet / 5, wins = []; let cats = 0, fishN = 0;
+  for (let r = 0; r < 3; r++) for (let c = 0; c < 5; c++) { if (g[r][c] === 'cat') cats++; if (g[r][c] === 'fish') fishN++; }
+  TJ_LINES.forEach(([name, rows]) => {
+    const s = g[rows[0]][0]; let n = 1; while (n < 5 && g[rows[n]][n] === s) n++;
+    if (n >= 3) wins.push({ name, sym: s, n, cells: rows.slice(0, n).map((r, c) => [r, c]), pay: tjCum[s][n - 3] * lb, bonus: 0 });
+  });
+  const mech = [];
+  wins.forEach(w => { if (w.sym === 'fish' && cats > 0) { w.bonus = w.pay * cats; if (!mech.includes('offer')) mech.push('offer'); } });
+  let lineSum = wins.reduce((a, w) => a + w.pay + w.bonus, 0), fishPay = 0;
+  if (g[1][2] === 'cat' && !wins.some(w => w.sym === 'cat' && w.cells.some(([r, c]) => r === 1 && c === 2))) { mech.push('bless'); lineSum *= 5; fishPay = fishN * 0.13 * bet; }
+  let guard = 0; const k = g[0][0];
+  if (g[0][4] === k && g[2][0] === k && g[2][4] === k) { mech.push('guard'); guard = TJ_CORNER[k] * bet; }
+  return { g, wins, mech, total: r2(lineSum + fishPay + guard) };
+}
+function tjPlay(bet) {
+  let g = tjBoard(), e = tjEval(g, bet);
+  if (Math.random() < TJ_Q) { let n = 0; while (e.total > 0 && n++ < 60) { g = tjBoard(); e = tjEval(g, bet); } }
+  return e;
+}
+const tjLabel = (win, bet) => { if (!win) return '空手'; const x = win / bet; return x < 1 ? '小赢' : x < 5 ? '喜中' : x < 20 ? '大吉' : x < 100 ? '大贺' : '神迹'; };
+
+/* wallet: bonus (彩金, not withdrawable, spent first) + deposit funds (充值金, includes winnings, withdrawable) */
+function tjCycle(t) {
+  const top = TJ_TIERS[TJ_TIERS.length - 1][0];
+  while (t.rec >= top) {
+    TJ_TIERS.forEach(([, amt], i) => { if (!t.claimed.includes(i)) t.mails.unshift({ id: uid(), t: Date.now(), i, amt, got: false }); });
+    t.rec = r2(t.rec - top); t.claimed = [];
+  }
+}
+function tjPaintTop() { const el = document.querySelector('.tj-top-r'); if (el) el.outerHTML = tjPill(); }
+function tjPill() {
+  const t = tjT(), un = tjUn(t);
+  return `<div class="tj-top-r"><button class="tj-bell" data-a="tjbell" aria-label="通知"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 17c1.5-1.4 2-3.4 2-6a4 4 0 0 1 8 0c0 2.6.5 4.6 2 6z"/><path d="M10 20a2 2 0 0 0 4 0M12 4V3"/><path d="M3.5 9.5A9 9 0 0 1 5 6.5M20.5 9.5A9 9 0 0 0 19 6.5" opacity=".7"/></svg>${un ? '<i class="tj-red"></i>' : ''}</button><div class="tj-pill"><span class="tj-chip"></span><b id="tjnum" data-a="tjwallet">${tjFmt(tjTotal(t))}</b><button class="tj-plus" data-a="tjplus">+</button></div></div>`;
+}
+function tjRechargeModal() {
+  const d = D(), t = d.tjt;
+  const top = TJ_TIERS[TJ_TIERS.length - 1][0];
+  const tiers = TJ_TIERS.map(([th, amt], i) => {
+    const got = t.claimed.includes(i), can = !got && t.rec >= th;
+    return `<div class="tj-tier"><span>累计充值 <b>${tjFmt(th)}</b></span><span>彩金 <b>${tjFmt(amt)}</b></span>${got ? '<em>已领取</em>' : can ? `<button data-a="tjclaim" data-i="${i}">领取</button>` : '<em class="lock">未达成</em>'}</div>`;
+  }).join('');
+  modal({
+    title: '充值', cls: 'tj', cancel: '关闭', ok: '确认充值',
+    html: `<div class="tj-m"><div class="tj-mrow"><span>银行存款</span><b>${fmt(d.balance)}</b></div><input class="mip-in" id="tjamt" type="text" inputmode="decimal" placeholder="充值金额（最低 10）">
+      <div class="mip-quick">${[10, 100, 1000, 5000, 10000].map(v => `<button data-q="${v}">${tjFmt(v)}</button>`).join('')}</div><div class="tj-mnote" id="tjest">比例 1 : 1，手续费 1%</div>
+      <div class="tj-msec">充值档位礼包<small>本轮累计 ${tjFmt(t.rec)} / ${tjFmt(top)}</small></div><div class="tj-bar"><i style="width:${Math.min(100, t.rec / top * 100)}%"></i></div>${tiers}
+      <div class="tj-mnote">礼包需自行领取；累计达到最高档位后本轮重置，未领取的礼包会补发到通知。</div></div>`,
+    onMount(el) {
+      const inp = el.querySelector('#tjamt'), est = el.querySelector('#tjest');
+      const upd = () => { const x = parseFloat(inp.value); est.textContent = x > 0 ? `将扣除银行存款 ${fmt(x)}，到账 ${tjFmt(r2(x * 0.99))} 筹码（手续费 ${fmt(r2(x * 0.01))}）` : '比例 1 : 1，手续费 1%'; };
+      inp.addEventListener('input', upd);
+      el.querySelectorAll('[data-q]').forEach(b => b.addEventListener('click', () => { inp.value = b.dataset.q; upd(); }));
+    },
+    onOk(el) {
+      const x = r2(parseFloat(el.querySelector('#tjamt').value));
+      if (!(x >= 10)) { toast('最低充值 10'); return false; }
+      if (x > d.balance + 1e-9) { toast('银行存款不足'); return false; }
+      if (!addTx(-x, '天机通充值')) return false;
+      t.cash = r2(t.cash + r2(x * 0.99)); t.rec = r2(t.rec + x); tjCycle(t);
+      save(); tjPaintTop(); toast('充值成功，到账 ' + tjFmt(r2(x * 0.99)) + ' 筹码'); return true;
+    },
+  });
+}
+function tjWalletModal() {
+  const t = tjT();
+  modal({
+    title: '资金明细', cls: 'tj', cancel: '关闭', ok: '提现',
+    html: `<div class="tj-m"><div class="tj-mrow big"><span>总资金</span><b>${tjFmt(tjTotal(t))}</b></div><div class="tj-mrow"><span>彩金<small>不可提现，优先消耗</small></span><b>${tjFmt(t.bonus)}</b></div><div class="tj-mrow"><span>充值金<small>含赢得的资金，可提现</small></span><b>${tjFmt(t.cash)}</b></div>
+      <input class="mip-in" id="tjwd" type="text" inputmode="decimal" placeholder="提现金额（最低 1,000）"><div class="tj-mnote" id="tjwdest">提现手续费 1%，到账银行存款</div></div>`,
+    onMount(el) {
+      const inp = el.querySelector('#tjwd'), est = el.querySelector('#tjwdest');
+      inp.addEventListener('input', () => { const x = parseFloat(inp.value); est.textContent = x > 0 ? `到账银行存款 ${fmt(r2(x * 0.99))}（手续费 ${fmt(r2(x * 0.01))}）` : '提现手续费 1%，到账银行存款'; });
+    },
+    onOk(el) {
+      const x = r2(parseFloat(el.querySelector('#tjwd').value));
+      if (!(x >= 1000)) { toast('最低提现 1,000'); return false; }
+      if (x > t.cash + 1e-9) { toast('可提现的充值金不足'); return false; }
+      t.cash = r2(t.cash - x); addTx(r2(x * 0.99), '天机通提现'); save(); tjPaintTop(); toast('提现成功，到账 ' + fmt(r2(x * 0.99))); return true;
+    },
+  });
+}
+function tjBellModal() {
+  const t = tjT();
+  const list = t.mails.length ? t.mails.map(m => `<div class="tj-tier"><span>充值礼包补发<small>累计 ${tjFmt(TJ_TIERS[m.i][0])} 档 · ${dt(m.t)}</small></span><span>彩金 <b>${tjFmt(m.amt)}</b></span>${m.got ? '<em>已领取</em>' : `<button data-a="tjmail" data-id="${m.id}">领取</button>`}</div>`).join('') : '<div class="mip-empty">暂无通知</div>';
+  modal({ title: '通知', cls: 'tj', cancel: '关闭', html: `<div class="tj-m">${list}</div>` });
+}
+function tjSlipModal() {
+  const t = tjT(); const id = t.slips[0]; if (!id) return;
+  const m = TJ_MECH[id]; t.slips.shift(); if (!t.seen.includes(id)) t.seen.push(id);
+  save(); const n = $('#tjslipn'), sb = $('#tjslip'); if (n) n.textContent = t.slips.length; if (sb && !t.slips.length) sb.hidden = true;
+  modal({ title: m.name, cls: 'tj', cancel: '知道了', html: `<div class="tj-m"><p class="tj-mdesc">${m.desc}</p><div class="tj-mnote">${m.note}</div><div class="tj-mnote">已记入说明书的「机关录」（${t.seen.length}/3）</div></div>` });
+}
+
+/* screens */
+function tjLineIcon(rows) {
+  let o = '<svg viewBox="0 0 70 42">';
+  for (let r = 0; r < 3; r++) for (let c = 0; c < 5; c++) o += `<rect x="${c * 14 + 1}" y="${r * 14 + 1}" width="12" height="12" rx="2" fill="${rows[c] === r ? '#b0574a' : '#3a2f29'}"/>`;
+  return o + `<polyline points="${rows.map((r, c) => `${c * 14 + 7},${r * 14 + 7}`).join(' ')}" fill="none" stroke="#ffb09c" stroke-width="1.6" stroke-linejoin="round"/></svg>`;
+}
+function tjManualHtml() {
+  const t = tjT();
+  const rows = TJ_ORDER.map(s => `<div class="tj-prow"><i>${TJ_SVG[s]}</i><b>${TJ_NAME[s]}</b>${[0, 1, 2].map(k => `<span><small>${TJ_PAY[s][k]}×</small>${tjFmt(TJ_PAY[s][k] * 20)}</span>`).join('')}</div>`).join('');
+  const mech = Object.keys(TJ_MECH).map(id => t.seen.includes(id) ? `<div class="tj-mech"><b>${TJ_MECH[id].name}</b><p>${TJ_MECH[id].desc}</p><small>${TJ_MECH[id].note}</small></div>` : '<div class="tj-mech lock"><b>？？？</b><p>尚未遇见。盘面下浮出签条时，点开即可揭晓。</p></div>').join('');
+  return `<div class="tj-hd2"><button class="tj-back" data-a="tjback">${CHEV}</button><span class="tj-hd2t">说明书</span></div><div class="tj-scroll tj-man">
+    <div class="tj-card"><small>倍数 × 每线押注 · 从最左一轮连起</small><h3>赔付簿</h3><div class="tj-phead"><span>符号</span><span>三连</span><span>四连</span><span>五连</span></div>${rows}
+    <p class="tj-pn">总押注平分到 5 条线：押 100 = 每线 20，三连鱼干赔 140。必须从最左一列开始连续相同才算中奖，多条线可叠加。</p>
+    <h3>五条线</h3><div class="tj-lines">${TJ_LINES.map(([n, r], i) => `<div>${tjLineIcon(r)}<span>${'①②③④⑤'[i]} ${n}</span></div>`).join('')}</div>
+    <h3>机关录<em>已遇见 ${t.seen.length}/3</em></h3><p class="tj-pn">神轮里藏着三处机关。碰上了，盘面下会浮出签条，点开就知道是哪一处。</p>${mech}
+    <h3>资金说明</h3><p class="tj-pn">总资金 = 彩金 + 充值金。彩金不可提现，只能在天机通内使用，下注时优先消耗。用彩金赢得的资金进入充值金，可以提现。充值与提现各收 1% 手续费，最低充值 10，最低提现 1,000。</p>
+    <p class="tj-pn">本游戏为模拟器，理论返还率约 35%–40%，仅供娱乐。</p></div></div>`;
+}
+function tjTableHtml() {
+  return `<div class="tj-hd2"><button class="tj-back" data-a="tjback">${CHEV}</button><span class="tj-hd2t">天机通</span>${tjPill()}</div>
+  <div class="tj-table" id="tjtable" data-a="tjunzoom"><div class="tj-stage" id="tjstage">
+    <div class="tj-item" data-a="tjzoom" data-k="cat" data-cx="50" data-cy="34" style="left:50%;top:34%;width:50%">${TJ_CATFACE}</div>
+    <div class="tj-item" data-a="tjzoom" data-k="cards" data-cx="28" data-cy="76" style="left:28%;top:76%;width:42%">${TJ_CARDS}</div>
+    <div class="tj-item" data-a="tjzoom" data-k="scratch" data-cx="73" data-cy="76" style="left:73%;top:76%;width:36%">${TJ_SCRATCH}</div>
+  </div><div class="tj-hint">点一点桌上的东西</div><div class="tj-pop" id="tjpop" data-a="noop"></div></div>`;
+}
+function tjGameHtml() {
+  const t = tjT(), st = S.tj;
+  if (!st.grid) st.grid = tjBoard();
+  st.bet = t.bet || 100;
+  const cells = st.grid.map(row => row.map(s => `<div class="tj-cell">${TJ_SVG[s]}</div>`).join('')).join('');
+  return `<div class="tj-hd"><button class="tj-back" data-a="tjback">${CHEV}</button><div class="tj-ttl"><small>五线 · 本筒已转 <span id="tjspins">${tjFmt(t.spins)}</span> 次</small><b>喵喵赐福</b></div>${tjPill()}</div>
+  <div class="tj-scroll"><div class="tj-banner"><span>五轮五线</span><i class="tj-medal">${TJ_SLEEP}</i><span>暗藏机关</span></div>
+  <div class="tj-frame"><div class="tj-board" id="tjboard">${cells}</div></div>
+  <div class="tj-res" id="tjres">空手</div><div class="tj-resub" id="tjresub"></div>
+  <button class="tj-slip" id="tjslip" data-a="tjslip" ${t.slips.length ? '' : 'hidden'}>签条 ×<span id="tjslipn">${t.slips.length}</span></button>
+  <div class="tj-bet"><span>押 <b id="tjbetv">${tjFmt(st.bet)}</b> 筹码</span><span>赢得 <b id="tjwin">0</b></span></div>
+  <div class="tj-panel"><div class="tj-chips">${[100, 500, 1000, 5000].map(v => `<button data-a="tjchip" data-v="${v}" class="${st.bet === v ? 'on' : ''}">${tjFmt(v)}</button>`).join('')}<button class="fast${st.fast ? ' on' : ''}" data-a="tjfast">⚡ 快</button></div>
+  <div class="tj-spinrow"><button data-a="tjminus">−</button><div id="tjbetbox">${tjFmt(st.bet)}</div><button data-a="tjplusbet">+</button><button class="go" id="tjspin" data-a="tjspin">转一把</button></div>
+  <div class="tj-err" id="tjerr"></div><button class="tj-link" data-a="tjman">游戏说明书</button></div></div>`;
+}
+function tjSet(view) {
+  S.tj.view = view;
+  const el = $('#tjscreen'); if (!el) return;
+  el.innerHTML = view === 'game' ? tjGameHtml() : view === 'manual' ? tjManualHtml() : tjTableHtml();
+}
+function tjZoom(k) {
+  const stg = $('#tjstage'), tb = $('#tjtable'); if (!stg || !tb) return;
+  const it = stg.querySelector(`[data-k="${k}"]`), W = tb.clientWidth, H = tb.clientHeight, sc = 2.25;
+  const cx = W * (+it.dataset.cx / 100), cy = H * (+it.dataset.cy / 100);
+  stg.style.transform = `translate(${W / 2 - sc * cx}px, ${H * 0.33 - sc * cy}px) scale(${sc})`;
+  stg.classList.add('zoomed'); stg.querySelectorAll('.tj-item').forEach(x => x.classList.toggle('sel', x === it));
+  const m = TJ_ITEMS[k], pop = $('#tjpop'); S.tj.zoom = k;
+  pop.innerHTML = `<b>${m.name}</b><span>${m.sub}</span><div class="tj-pop-b"><button data-a="tjman" ${m.ready ? '' : 'disabled'}>说明书</button><button class="go" data-a="tjgo" ${m.ready ? '' : 'disabled'}>开始游戏</button></div>`;
+  pop.classList.add('on');
+}
+function tjUnzoom() {
+  const stg = $('#tjstage'); if (!stg) return;
+  stg.style.transform = ''; stg.classList.remove('zoomed'); stg.querySelectorAll('.tj-item').forEach(x => x.classList.remove('sel'));
+  $('#tjpop')?.classList.remove('on'); S.tj.zoom = null;
+}
+function tjGo() {
+  const bl = $('#tjblack'); if (!bl) return;
+  bl.className = 'tj-black on';
+  setTimeout(() => { tjSet('game'); setTimeout(() => { bl.className = 'tj-black'; }, 260); }, 520);
+}
+function tjBetSet(v) {
+  const t = tjT(), st = S.tj; st.bet = v; t.bet = v; save();
+  $('#tjbetv').textContent = tjFmt(v); $('#tjbetbox').textContent = tjFmt(v); $('#tjerr').textContent = '';
+  document.querySelectorAll('.tj-chips [data-v]').forEach(b => b.classList.toggle('on', +b.dataset.v === v));
+}
+function tjStep(dir) {
+  const cur = S.tj.bet; let i = TJ_BETS.findIndex(v => v >= cur); if (i < 0) i = TJ_BETS.length - 1;
+  i = dir > 0 ? Math.min(TJ_BETS.length - 1, TJ_BETS[i] > cur ? i : i + 1) : Math.max(0, TJ_BETS[i] < cur ? i : i - 1);
+  tjBetSet(TJ_BETS[i]);
+}
+function tjSpin() {
+  const st = S.tj; if (st.busy || st.view !== 'game') return;
+  const d = D(), t = d.tjt, bet = st.bet, err = $('#tjerr');
+  if (tjTotal(t) < bet) { err.textContent = '余额不够这一把'; return; }
+  err.textContent = '';
+  tjSpend(t, bet);
+  const e = tjPlay(bet); st.grid = e.g;
+  t.cash = r2(t.cash + e.total); t.spins++;
+  const fresh = [], known = [];
+  e.mech.forEach(id => { if (t.seen.includes(id)) known.push(id); else { if (!t.slips.includes(id)) t.slips.push(id); fresh.push(id); } });
+  save();
+  const cells = [...document.querySelectorAll('#tjboard .tj-cell')], shown = tjTotal(t) - e.total;
+  const num = $('#tjnum'); if (num) num.textContent = tjFmt(r2(shown));
+  $('#tjspins').textContent = tjFmt(t.spins); $('#tjwin').textContent = '0';
+  const res = $('#tjres'); res.textContent = '…'; res.className = 'tj-res'; $('#tjresub').textContent = '';
+  cells.forEach(c => c.classList.remove('win'));
+  st.busy = true; $('#tjspin').classList.add('busy');
+  const stops = [0, 1, 2, 3, 4].map(c => (st.fast ? 220 : 650) + c * (st.fast ? 130 : 260)), stopped = [false, false, false, false, false], t0 = Date.now();
+  const rnd = () => TJ_SVG[TJ_ORDER[Math.floor(Math.random() * 6)]];
+  const finish = () => {
+    st.busy = false; clearInterval(st.iv); st.iv = null;
+    $('#tjspin')?.classList.remove('busy');
+    e.wins.forEach(w => w.cells.forEach(([r, c]) => cells[r * 5 + c]?.classList.add('win')));
+    if (e.mech.includes('guard')) [[0, 0], [0, 4], [2, 0], [2, 4]].forEach(([r, c]) => cells[r * 5 + c]?.classList.add('win'));
+    res.textContent = tjLabel(e.total, bet); res.className = 'tj-res' + (e.total ? ' hit' : '');
+    $('#tjwin').textContent = tjFmt(e.total);
+    const parts = e.wins.map(w => `${w.name} ${TJ_NAME[w.sym]}×${w.n}`);
+    if (known.length) parts.push('触发 ' + known.map(id => TJ_MECH[id].name).join('、'));
+    $('#tjresub').textContent = parts.join(' · ');
+    if (fresh.length) { const sb = $('#tjslip'); $('#tjslipn').textContent = t.slips.length; sb.hidden = false; }
+    const nm = $('#tjnum'); if (nm) nm.textContent = tjFmt(tjTotal(t));
+  };
+  st.iv = setInterval(() => {
+    const el = Date.now() - t0;
+    for (let c = 0; c < 5; c++) {
+      for (let r = 0; r < 3; r++) {
+        const cell = cells[r * 5 + c]; if (!cell) continue;
+        if (el < stops[c]) { cell.innerHTML = rnd(); cell.classList.add('spin'); }
+        else if (!stopped[c]) { cell.innerHTML = TJ_SVG[e.g[r][c]]; cell.classList.remove('spin'); }
+      }
+      if (el >= stops[c]) stopped[c] = true;
+    }
+    if (el >= stops[4] + 60) finish();
+  }, 80);
+}
+
+const INST_NAMES = { tjt: '天机通' };
+const homeApps = () => [...APPS, ...D().inst.map(id => [id, INST_NAMES[id]]).filter(x => x[1])];
+let devTaps = 0, devT = 0;
+function devModal() {
+  modal({ title: '开发者口令', msg: '', input: { ph: '请输入口令', mode: 'text' }, ok: '确认', onOk(el) {
+    if (el.querySelector('.mip-in').value.trim() !== 'dbtbxwm') { toast('口令错误'); return false; }
+    G().dev = !G().dev; save(); toast(G().dev ? '开发者功能已开启：银行可调整余额' : '开发者功能已关闭'); return true;
+  } });
+}
+
 const V = {
   home: {
     dark: true,
     render() {
       const st = D().story?.t, unread = Object.values(D().unread).reduce((a, b) => a + b, 0);
       return `<div class="mip-home"><div class="mip-widget"><div class="wd">${st ? sWeek(st) : '剧情时间'}</div><div class="wt">${st ? sTime(st) : '--:--'}</div><div class="ws">${st ? sDate(st) : '尚未同步，等待下一条回复'}</div></div>
-      <div class="mip-grid">${APPS.map(([id, name]) => `<div class="mip-ico" data-a="open" data-app="${id}"><div class="mip-icon">${ICONS[id]}</div>${id === 'contacts' && unread ? `<i class="mip-badge">${unread}</i>` : ''}<span>${name}</span></div>`).join('')}</div></div>`;
+      <div class="mip-grid">${homeApps().map(([id, name]) => `<div class="mip-ico" data-a="open" data-app="${id}"><div class="mip-icon">${ICONS[id]}</div>${id === 'contacts' && unread ? `<i class="mip-badge">${unread}</i>` : ''}<span>${name}</span></div>`).join('')}</div></div>`;
     },
   },
   bank: {
@@ -907,7 +1293,7 @@ const V = {
            <div class="mip-row"><span>已计利息</span><b>${fmt(L.accrued)}</b></div>
            <div class="mip-row"><span>年利率</span><b>${(APR * 100).toFixed(1)}%</b></div>
            <div class="mip-row"><span>剩余可借额度</span><b>${fmt(LOAN_MAX - L.principal)}</b></div>`;
-      return `${nav('银行', { back: '主屏幕', right: '<button class="mip-txt" data-a="adjust">调整</button>' })}<div class="mip-scroll">${cardHtml(d)}
+      return `${nav('银行', { back: '主屏幕', right: G().dev ? '<button class="mip-txt" data-a="adjust">调整</button>' : '' })}<div class="mip-scroll">${cardHtml(d)}
       ${nt ? `<p class="mip-foot cardhint">再存入 ${fmt(nt[0] - d.balance)} 可升级为「${nt[2]}」</p>` : ''}${warn}
       <div class="mip-grid2"><button data-a="borrow">借款</button><button data-a="repay">还款</button><button data-a="tofx">转入 FX</button><button data-a="fromfx">FX 转出</button></div>
       <div class="mip-sec">资产</div><div class="mip-group">
@@ -925,8 +1311,8 @@ const V = {
   appstore: {
     render() {
       const a = S.as, q = a.q.trim().toLowerCase();
-      const row = (x, rank) => `<div class="mip-row as-row">${rank ? `<i class="rk">${rank}</i>` : ''}${asIcon(x)}<span>${esc(x.n)}<small>${esc(x.s)}</small></span>${x.fx ? '<span class="as-inst">已安装</span>' : '<button class="mip-get" data-a="get">获取</button>'}</div>`;
-      const slide = x => `<div class="as-slide" style="background:linear-gradient(145deg,hsl(${x.h} 72% 58%),hsl(${(x.h + 45) % 360} 70% 36%))"><small>今日推荐</small><b>${esc(x.n)}</b><span>${esc(x.s)}</span><div class="as-sf">${asIcon(x)}<em>${esc(x.n)}</em><button class="mip-get" data-a="get">获取</button></div></div>`;
+      const row = (x, rank) => `<div class="mip-row as-row">${rank ? `<i class="rk">${rank}</i>` : ''}${asIcon(x)}<span>${esc(x.n)}<small>${esc(x.s)}</small></span>${asBtn(x)}</div>`;
+      const slide = x => `<div class="as-slide" style="background:linear-gradient(145deg,hsl(${x.h} 72% 58%),hsl(${(x.h + 45) % 360} 70% 36%))"><small>今日推荐</small><b>${esc(x.n)}</b><span>${esc(x.s)}</span><div class="as-sf">${asIcon(x)}<em>${esc(x.n)}</em>${asBtn(x)}</div></div>`;
       let top = '', body = '';
       if (a.tab === 'home') {
         top = `<div class="as-top"><button class="mip-back" data-a="back">${CHEV}</button><div class="as-sbox"><input id="asq" placeholder="Search" value="${esc(a.q)}" autocomplete="off"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0a84ff" stroke-width="2.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></div></div>`;
@@ -970,6 +1356,20 @@ const V = {
       mark(); start();
     },
     unmount() { clearInterval(asTimer); asTimer = null; },
+  },
+  tjt: {
+    dark: true,
+    render() {
+      const st = S.tj, boot = st.boot;
+      const scr = st.view === 'game' ? tjGameHtml() : st.view === 'manual' ? tjManualHtml() : tjTableHtml();
+      return `<div class="tj"><div id="tjscreen">${scr}</div><div class="tj-black${boot ? ' on' : ''}" id="tjblack">${boot ? '<p>模拟器仅供娱乐，切勿赌博！</p>' : ''}</div></div>`;
+    },
+    mount() {
+      const st = S.tj;
+      if (st.boot) setTimeout(() => { const bl = $('#tjblack'); if (!bl) return; st.boot = false; bl.classList.remove('on'); setTimeout(() => { bl.innerHTML = ''; }, 500); }, 2000);
+      else if (st.view === 'table' && st.zoom) tjZoom(st.zoom);
+    },
+    unmount() { clearInterval(S.tj.iv); S.tj.iv = null; S.tj.busy = false; },
   },
   contacts: {
     render() {
@@ -1046,14 +1446,14 @@ function render(anim) {
   $('#mip-phone').dataset.sb = v.dark ? 'l' : 'd';
   v.mount?.(el);
 }
-function renderKeep() { if (fxQuiet) return; if (S.open && S.app !== 'chat' && S.app !== 'settings') render(); else if (S.open && S.app === 'chat') paintMsgs(S.busy); }
+function renderKeep() { if (fxQuiet) return; if (S.open && S.app !== 'chat' && S.app !== 'settings' && S.app !== 'tjt') render(); else if (S.open && S.app === 'chat') paintMsgs(S.busy); }
 function go(app, p = {}) { unmountCur(); S.stack.push([S.app, S.p]); S.app = app; S.p = p; render(true); }
 function back() { unmountCur(); const pv = S.stack.pop(); if (pv) [S.app, S.p] = pv; else { S.app = 'home'; S.p = {}; } render(true); }
 function toHome() { unmountCur(); S.stack = []; S.app = 'home'; S.p = {}; render(true); }
 
 const setOn = el => el.parentElement.querySelectorAll('button').forEach(b => b.classList.toggle('on', b === el));
 const A = {
-  open: el => { if (el.dataset.app === 'fx') S.fxTab = 'mkt'; go(el.dataset.app); },
+  open: el => { if (el.dataset.app === 'fx') S.fxTab = 'mkt'; if (el.dataset.app === 'tjt') Object.assign(S.tj, { view: 'table', boot: true, zoom: null, busy: false }); go(el.dataset.app); },
   back: () => back(),
   homebar: () => (S.app === 'home' ? closePhone() : toHome()),
   adjust: () => modal({ title: '手动调整余额', msg: '正数增加，负数减少', input: { ph: '例如 500 或 -200' }, onOk(el) { const v = r2(parseFloat(el.querySelector('.mip-in').value)); if (!v) { toast('请输入金额'); return false; } if (addTx(v, '手动调整')) renderKeep(); else return false; } }),
@@ -1079,7 +1479,48 @@ const A = {
     if (max <= 0) return toast(F.margin > 0 ? 'FX 资金被融资保证金占用' : 'FX 账户没有可转出的现金');
     askAmount('从 FX 转出', D().black ? '转出的资金会自动抵扣欠款' : '资金将转回存款', max, v => { F.cash = r2(F.cash - v); addTx(v, 'FX 转出'); });
   },
-  astab: el => { S.as.tab = el.dataset.k; S.as.cat = ''; render(); },
+  noop: () => {},
+  asget: el => {
+    const id = el.dataset.id, d = D(); if (S.as.dl) return; S.as.dl = id;
+    el.textContent = '下载中…'; el.disabled = true;
+    setTimeout(() => { if (!d.inst.includes(id)) d.inst.push(id); S.as.dl = null; save(); toast('已安装「' + (INST_NAMES[id] || id) + '」'); if (S.open && S.app === 'appstore') render(); }, 1600);
+  },
+  tjzoom: el => tjZoom(el.dataset.k),
+  tjunzoom: () => { if (S.tj.zoom) tjUnzoom(); },
+  tjgo: () => tjGo(),
+  tjman: () => { S.tj.from = S.tj.view; tjSet('manual'); },
+  tjback: () => {
+    const st = S.tj;
+    if (st.view === 'manual') { const f = st.from || 'table'; tjSet(f); if (f === 'table' && st.zoom) tjZoom(st.zoom); return; }
+    if (st.view === 'game') { clearInterval(st.iv); st.iv = null; st.busy = false; tjSet('table'); tjZoom('cat'); return; }
+    if (st.zoom) return tjUnzoom();
+    back();
+  },
+  tjchip: el => tjBetSet(+el.dataset.v),
+  tjminus: () => tjStep(-1),
+  tjplusbet: () => tjStep(1),
+  tjfast: el => { S.tj.fast = !S.tj.fast; el.classList.toggle('on', S.tj.fast); },
+  tjspin: () => tjSpin(),
+  tjslip: () => tjSlipModal(),
+  tjbell: () => tjBellModal(),
+  tjwallet: () => tjWalletModal(),
+  tjplus: () => tjRechargeModal(),
+  tjclaim: el => {
+    const t = tjT(), i = +el.dataset.i, th = TJ_TIERS[i];
+    if (t.claimed.includes(i) || t.rec < th[0]) return;
+    t.claimed.push(i); t.bonus = r2(t.bonus + th[1]); save(); tjPaintTop(); toast('已领取彩金 ' + tjFmt(th[1]));
+    document.querySelector('.mip-modal.tj')?.remove(); tjRechargeModal();
+  },
+  tjmail: el => {
+    const t = tjT(), m = t.mails.find(x => x.id === el.dataset.id); if (!m || m.got) return;
+    m.got = true; t.bonus = r2(t.bonus + m.amt); save(); tjPaintTop(); toast('已领取彩金 ' + tjFmt(m.amt));
+    document.querySelector('.mip-modal.tj')?.remove(); tjBellModal();
+  },
+  astab: el => {
+    const k = el.dataset.k;
+    if (k === 'me') { const n = Date.now(); devTaps = (n - devT < 2500 ? devTaps : 0) + 1; devT = n; if (devTaps >= 5) { devTaps = 0; devModal(); } } else devTaps = 0;
+    S.as.tab = k; S.as.cat = ''; render();
+  },
   ascat: el => { S.as.cat = el.dataset.c || ''; render(); },
   soon: () => toast('功能即将开放'),
   get: () => toast('下载功能即将开放'),
